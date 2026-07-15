@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小能 | Education Strategy Researcher</title>
+    <meta name="description" content="Independent Researcher in International Education, AI & Education, and Education Investment. 国际教育、AI 教育与教育投资领域的独立战略研究。">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'Noto Sans SC', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#0f172a',
+                        secondary: '#475569',
+                        accent: '#2563eb',
+                        'accent-light': '#3b82f6',
+                        surface: '#f8fafc',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', 'Noto Sans SC', sans-serif; }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #0f172a 0%, #2563eb 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px -12px rgba(15, 23, 42, 0.12);
+        }
+    </style>
+</head>
+<body class="bg-white text-primary antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 bg-white/90 backdrop-blur-md border-b border-slate-100 z-50">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold tracking-tight">小能 <span class="text-slate-400 font-normal text-sm ml-2">Education Strategy Researcher</span></a>
+            <div class="hidden md:flex items-center space-x-8 text-sm font-medium text-secondary">
+                <a href="#about" class="hover:text-accent transition-colors">关于</a>
+                <a href="#insights" class="hover:text-accent transition-colors">知识智库</a>
+                <a href="#services" class="hover:text-accent transition-colors">咨询服务</a>
+                <a href="#contact" class="px-5 py-2.5 bg-primary text-white rounded-full hover:bg-accent transition-colors">预约咨询</a>
+            </div>
+            <button id="mobile-menu-btn" class="md:hidden p-2 text-primary">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-6 py-4 space-y-3">
+            <a href="#about" class="block text-secondary hover:text-accent">关于</a>
+            <a href="#insights" class="block text-secondary hover:text-accent">知识智库</a>
+            <a href="#services" class="block text-secondary hover:text-accent">咨询服务</a>
+            <a href="#contact" class="block text-accent font-medium">预约咨询</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="pt-32 pb-20 md:pt-48 md:pb-32 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="max-w-3xl">
+                <p class="text-accent font-semibold tracking-wide text-sm mb-4 fade-in">INDEPENDENT EDUCATION RESEARCH</p>
+                <h1 class="text-5xl md:text-7xl font-bold tracking-tight mb-6 fade-in" style="transition-delay: 0.1s">
+                    小能
+                </h1>
+                <h2 class="text-2xl md:text-3xl font-medium text-secondary mb-6 fade-in" style="transition-delay: 0.2s">
+                    Education Strategy Researcher <span class="text-slate-300 mx-2">|</span> 教育战略研究员
+                </h2>
+                <p class="text-lg md:text-xl text-secondary leading-relaxed mb-10 fade-in" style="transition-delay: 0.3s">
+                    Independent Researcher in International Education, AI & Education, and Education Investment.<br>
+                    聚焦国际教育、民办教育、AI 教育及教育投资，为教育集团、教育企业与投资者提供独立、深度的战略研究与决策支持。
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 fade-in" style="transition-delay: 0.4s">
+                    <a href="#contact" class="inline-flex items-center justify-center px-8 py-4 bg-primary text-white rounded-full font-medium hover:bg-accent transition-colors">
+                        发起咨询委托
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    </a>
+                    <a href="#insights" class="inline-flex items-center justify-center px-8 py-4 border border-slate-200 text-primary rounded-full font-medium hover:border-accent hover:text-accent transition-colors">
+                        浏览知识智库
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-20 md:py-28 bg-surface px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-16 items-start">
+                <div class="fade-in">
+                    <p class="text-accent font-semibold tracking-wide text-sm mb-3">ABOUT</p>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">为教育行业的复杂决策<br>提供清晰的研究视角</h2>
+                    <p class="text-secondary leading-relaxed mb-6">
+                        教育行业正处于政策、技术与资本的多重变革之中。国际教育格局重塑，民办教育转型深化，AI 技术正在重新定义教与学，教育投资也在寻找新一轮确定性。
+                    </p>
+                    <p class="text-secondary leading-relaxed mb-8">
+                        我以独立研究者的身份，连接宏观趋势与微观落地，帮助客户回答那些"没有标准答案"的问题：市场是否值得进入？政策风险如何评估？AI 教育产品的真实机会在哪？投资标的的核心护城河是什么？
+                    </p>
+                    <div class="grid grid-cols-3 gap-6 pt-8 border-t border-slate-200">
+                        <div>
+                            <p class="text-3xl font-bold text-primary">3+</p>
+                            <p class="text-sm text-secondary mt-1">核心研究领域</p>
+                        </div>
+                        <div>
+                            <p class="text-3xl font-bold text-primary">B2B</p>
+                            <p class="text-sm text-secondary mt-1">服务企业客户</p>
+                        </div>
+                        <div>
+                            <p class="text-3xl font-bold text-primary">独立</p>
+                            <p class="text-sm text-secondary mt-1">第三方研究视角</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="space-y-6 fade-in">
+                    <div class="bg-white p-6 rounded-2xl border border-slate-100 card-hover">
+                        <div class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2">国际教育</h3>
+                        <p class="text-secondary text-sm leading-relaxed">国际学校市场、海外升学路径、跨境教育合作、课程体系与合规趋势分析。</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-slate-100 card-hover">
+                        <div class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2">AI & 教育科技</h3>
+                        <p class="text-secondary text-sm leading-relaxed">AI 学习产品、教育 SaaS、自适应学习、教育数字化转型与产品竞争格局研究。</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-slate-100 card-hover">
+                        <div class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2">教育投资</h3>
+                        <p class="text-secondary text-sm leading-relaxed">教育赛道投资分析、标的研究、市场进入评估、商业模式拆解与尽职调查支持。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Insights / Knowledge Hub -->
+    <section id="insights" class="py-20 md:py-28 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 fade-in">
+                <div>
+                    <p class="text-accent font-semibold tracking-wide text-sm mb-3">KNOWLEDGE HUB</p>
+                    <h2 class="text-3xl md:text-4xl font-bold">知识智库</h2>
+                </div>
+                <p class="text-secondary mt-4 md:mt-0 max-w-md text-sm">
+                    持续输出的研究观点与行业洞察，既是个人 IP 的内容资产，也是与客户建立信任的基础。
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <article class="bg-surface rounded-2xl p-6 card-hover border border-slate-100 fade-in">
+                    <p class="text-xs font-semibold text-accent mb-3">国际教育 · 2026.07</p>
+                    <h3 class="text-lg font-bold mb-3 leading-snug">民办国际化学校：政策收紧后的三种转型路径</h3>
+                    <p class="text-secondary text-sm leading-relaxed mb-4">
+                        从合规化、课程调整到客群重构，分析民办国际化学校在政策环境变化下的可行出路。
+                    </p>
+                    <span class="text-sm font-medium text-primary">阅读概览 →</span>
+                </article>
+
+                <article class="bg-surface rounded-2xl p-6 card-hover border border-slate-100 fade-in" style="transition-delay: 0.1s">
+                    <p class="text-xs font-semibold text-accent mb-3">AI 教育 · 2026.06</p>
+                    <h3 class="text-lg font-bold mb-3 leading-snug">AI 教育产品的真正护城河在哪里？</h3>
+                    <p class="text-secondary text-sm leading-relaxed mb-4">
+                        拆解 AI  tutor、自适应学习、教师助手等赛道，探讨技术、数据与教研能力如何形成壁垒。
+                    </p>
+                    <span class="text-sm font-medium text-primary">阅读概览 →</span>
+                </article>
+
+                <article class="bg-surface rounded-2xl p-6 card-hover border border-slate-100 fade-in" style="transition-delay: 0.2s">
+                    <p class="text-xs font-semibold text-accent mb-3">教育投资 · 2026.05</p>
+                    <h3 class="text-lg font-bold mb-3 leading-snug">教育投资回暖？四个值得重新评估的细分赛道</h3>
+                    <p class="text-secondary text-sm leading-relaxed mb-4">
+                        职业教育、教育出海、AI 基础设施、银发教育——当前阶段的投资逻辑与风险点。
+                    </p>
+                    <span class="text-sm font-medium text-primary">阅读概览 →</span>
+                </article>
+
+                <article class="bg-surface rounded-2xl p-6 card-hover border border-slate-100 fade-in">
+                    <p class="text-xs font-semibold text-accent mb-3">市场研究 · 2026.04</p>
+                    <h3 class="text-lg font-bold mb-3 leading-snug">区域教育市场进入评估：从需求侧到供给侧</h3>
+                    <p class="text-secondary text-sm leading-relaxed mb-4">
+                        一套可用于评估新城市/新区域教育市场机会的研究框架，包含关键指标与数据源。
+                    </p>
+                    <span class="text-sm font-medium text-primary">阅读概览 →</span>
+                </article>
+
+                <article class="bg-surface rounded-2xl p-6 card-hover border border-slate-100 fade-in" style="transition-delay: 0.1s">
+                    <p class="text-xs font-semibold text-accent mb-3">民办教育 · 2026.03</p>
+                    <h3 class="text-lg font-bold mb-3 leading-snug">民办学校运营效率：被忽视的隐性成本</h3>
+                    <p class="text-secondary text-sm leading-relaxed mb-4">
+                        从师资结构、招生漏斗到课程产品化，分析民办学校利润表背后的结构性问题。
+                    </p>
+                    <span class="text-sm font-medium text-primary">阅读概览 →</span>
+                </article>
+
+                <article class="bg-surface rounded-2xl p-6 card-hover border border-slate-100 fade-in" style="transition-delay: 0.2s">
+                    <p class="text-xs font-semibold text-accent mb-3">战略研究 · 2026.02</p>
+                    <h3 class="text-lg font-bold mb-3 leading-snug">教育集团并购后的整合难题</h3>
+                    <p class="text-secondary text-sm leading-relaxed mb-4">
+                        并购只是起点。从品牌、文化、教学标准到 IT 系统，讨论投后整合的关键成功因素。
+                    </p>
+                    <span class="text-sm font-medium text-primary">阅读概览 →</span>
+                </article>
+            </div>
+
+            <div class="mt-10 text-center fade-in">
+                <p class="text-secondary text-sm">更多深度内容持续更新中。如需完整报告或定制化研究，请通过下方入口联系。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-20 md:py-28 bg-surface px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-16 fade-in">
+                <p class="text-accent font-semibold tracking-wide text-sm mb-3">SERVICES</p>
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">咨询服务</h2>
+                <p class="text-secondary">
+                    面向教育集团、教育企业与投资机构，提供三类独立研究型服务。价格根据项目复杂度与交付周期单独评估，以下为常规参考区间。
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl p-8 border border-slate-100 card-hover fade-in">
+                    <div class="w-14 h-14 bg-blue-50 rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">战略咨询</h3>
+                    <p class="text-secondary text-sm leading-relaxed mb-6">
+                        市场进入评估、业务模式设计、竞争格局分析、政策风险解读、战略规划建议。
+                    </p>
+                    <p class="text-sm text-secondary mb-6">适合：教育集团战略部门、教育创业者、投资机构</p>
+                    <div class="pt-6 border-t border-slate-100">
+                        <p class="text-xs text-secondary mb-1">参考区间</p>
+                        <p class="text-2xl font-bold text-primary">¥8,000 起</p>
+                        <p class="text-xs text-secondary mt-1">按项目周期与深度报价</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-8 border border-slate-100 card-hover fade-in" style="transition-delay: 0.1s">
+                    <div class="w-14 h-14 bg-blue-50 rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">调研报告</h3>
+                    <p class="text-secondary text-sm leading-relaxed mb-6">
+                        行业白皮书、细分市场研究、竞品对标、用户调研、投资备忘录、尽职调查支持材料。
+                    </p>
+                    <p class="text-sm text-secondary mb-6">适合：投资机构、企业战略部、行业会议/发布</p>
+                    <div class="pt-6 border-t border-slate-100">
+                        <p class="text-xs text-secondary mb-1">参考区间</p>
+                        <p class="text-2xl font-bold text-primary">¥15,000 起</p>
+                        <p class="text-xs text-secondary mt-1">按报告体量与数据源报价</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-8 border border-slate-100 card-hover fade-in" style="transition-delay: 0.2s">
+                    <div class="w-14 h-14 bg-blue-50 rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">专家访谈 / 顾问</h3>
+                    <p class="text-secondary text-sm leading-relaxed mb-6">
+                        定向专家访谈、管理层工作坊、项目顾问陪跑、外部独立董事/委员会支持。
+                    </p>
+                    <p class="text-sm text-secondary mb-6">适合：需要持续外部视角的决策团队</p>
+                    <div class="pt-6 border-t border-slate-100">
+                        <p class="text-xs text-secondary mb-1">参考区间</p>
+                        <p class="text-2xl font-bold text-primary">¥3,000 / 小时起</p>
+                        <p class="text-xs text-secondary mt-1">可按月度顾问制合作</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process -->
+    <section class="py-20 md:py-28 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-16 fade-in">
+                <p class="text-accent font-semibold tracking-wide text-sm mb-3">HOW IT WORKS</p>
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">合作流程</h2>
+            </div>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="text-center fade-in">
+                    <div class="w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center text-lg font-bold mx-auto mb-4">1</div>
+                    <h3 class="font-bold mb-2">提交需求</h3>
+                    <p class="text-secondary text-sm">通过表单简述你的问题、背景与预期交付物。</p>
+                </div>
+                <div class="text-center fade-in" style="transition-delay: 0.1s">
+                    <div class="w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center text-lg font-bold mx-auto mb-4">2</div>
+                    <h3 class="font-bold mb-2">初步沟通</h3>
+                    <p class="text-secondary text-sm">1-2 次线上沟通，明确研究范围、方法与周期。</p>
+                </div>
+                <div class="text-center fade-in" style="transition-delay: 0.2s">
+                    <div class="w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center text-lg font-bold mx-auto mb-4">3</div>
+                    <h3 class="font-bold mb-2">签约启动</h3>
+                    <p class="text-secondary text-sm">确认报价、交付节点与保密条款后启动项目。</p>
+                </div>
+                <div class="text-center fade-in" style="transition-delay: 0.3s">
+                    <div class="w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center text-lg font-bold mx-auto mb-4">4</div>
+                    <h3 class="font-bold mb-2">交付迭代</h3>
+                    <p class="text-secondary text-sm">按节点交付研究成果，支持一次主要修订。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 md:py-28 bg-surface px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-16">
+                <div class="fade-in">
+                    <p class="text-accent font-semibold tracking-wide text-sm mb-3">GET IN TOUCH</p>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">预约咨询 / 提交需求</h2>
+                    <p class="text-secondary leading-relaxed mb-8">
+                        如果你有国际教育、民办教育、AI 教育或教育投资相关的问题，欢迎描述你的需求。我会在 1-2 个工作日内回复，确认是否匹配以及下一步沟通时间。
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 bg-white rounded-lg flex items-center justify-center border border-slate-200 mr-4 shrink-0">
+                                <svg class="w-5 h-5 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            </div>
+                            <div>
+                                <p class="font-medium">邮箱</p>
+                                <p class="text-secondary text-sm">hello@xiaoneng.education（示例，请替换）</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 bg-white rounded-lg flex items-center justify-center border border-slate-200 mr-4 shrink-0">
+                                <svg class="w-5 h-5 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            </div>
+                            <div>
+                                <p class="font-medium">响应时间</p>
+                                <p class="text-secondary text-sm">工作日 1-2 个工作日内回复</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-8 border border-slate-100 fade-in" style="transition-delay: 0.1s">
+                    <form id="contact-form" class="space-y-5">
+                        <div class="grid md:grid-cols-2 gap-5">
+                            <div>
+                                <label class="block text-sm font-medium mb-2">姓名</label>
+                                <input type="text" name="name" required class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-accent focus:ring-2 focus:ring-blue-100 outline-none transition-all" placeholder="你的姓名">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium mb-2">公司/机构</label>
+                                <input type="text" name="company" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-accent focus:ring-2 focus:ring-blue-100 outline-none transition-all" placeholder="选填">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">联系邮箱</label>
+                            <input type="email" name="email" required class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-accent focus:ring-2 focus:ring-blue-100 outline-none transition-all" placeholder="example@company.com">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">需求类型</label>
+                            <select name="service" required class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-accent focus:ring-2 focus:ring-blue-100 outline-none transition-all bg-white">
+                                <option value="">请选择</option>
+                                <option value="strategy">战略咨询</option>
+                                <option value="research">调研报告</option>
+                                <option value="expert">专家访谈 / 顾问</option>
+                                <option value="other">其他</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">需求描述</label>
+                            <textarea name="message" rows="4" required class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-accent focus:ring-2 focus:ring-blue-100 outline-none transition-all resize-none" placeholder="请简要描述你的问题、目标、时间要求等"></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-4 bg-primary text-white rounded-xl font-medium hover:bg-accent transition-colors">
+                            提交需求
+                        </button>
+                    </form>
+                    <div id="form-success" class="hidden text-center py-12">
+                        <div class="w-16 h-16 bg-green-50 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">需求已提交</h3>
+                        <p class="text-secondary">我会在 1-2 个工作日内与你联系。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white py-12 px-6">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-6 md:mb-0 text-center md:text-left">
+                <p class="text-xl font-bold mb-1">小能</p>
+                <p class="text-slate-400 text-sm">Education Strategy Researcher · 教育战略研究员</p>
+            </div>
+            <div class="flex space-x-6 text-sm text-slate-400">
+                <a href="#about" class="hover:text-white transition-colors">关于</a>
+                <a href="#insights" class="hover:text-white transition-colors">知识智库</a>
+                <a href="#services" class="hover:text-white transition-colors">咨询服务</a>
+                <a href="#contact" class="hover:text-white transition-colors">联系</a>
+            </div>
+        </div>
+        <div class="max-w-6xl mx-auto mt-8 pt-8 border-t border-slate-800 text-center text-slate-500 text-sm">
+            <p>© 2026 小能. Independent Researcher in International Education, AI & Education, and Education Investment.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on link click
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Fade-in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Form handling
+        const form = document.getElementById('contact-form');
+        const formSuccess = document.getElementById('form-success');
+
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            // In production, this would send data to a backend or form service
+            // For now, just show success state
+            form.classList.add('hidden');
+            formSuccess.classList.remove('hidden');
+        });
+    </script>
+</body>
+</html>
